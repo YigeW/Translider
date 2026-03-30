@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Test files
+test_files/
+
+# API Keys
+config.yaml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
